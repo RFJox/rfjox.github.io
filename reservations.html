@@ -1,0 +1,114 @@
+<!--HTML RODOLFO HOTEL -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Reservations - Oasis Hotel</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Show a table to reverse in the hotel.">
+  <link href="styles/styles.css" rel="stylesheet">
+</head>
+
+<body>
+<div id="wrapper">
+
+<!-- Header -->
+  <header class="main-header">
+    <div class="logo-container">
+      <img src="images/logo.png" alt="Oasis Hotel" class="logo">
+    </div>
+  </header>
+
+<!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms/water_room.html">Water Room</a></li>
+      <li><a href="rooms/sand_room.html">Sand Room</a></li>
+      <li><a href="events/special_events.html">Weekend Events</a></li>
+      <li><a href="reservations.html">Reservations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+<!-- Main Content -->
+  <main>
+    <h1>Reserve Your Stay</h1>
+    <p>Plan your perfect getaway at Oasis Hotel.</p>
+    <p>Complete the form below to request your reservation.</p>
+
+    <form action="#" method="post" class="reservation-form">
+
+    <!-- Guest Information -->
+      <fieldset>
+        <legend>Guest Information</legend>
+        <label for="fullname">Full Name *</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone *</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="guests">Number of Guests *</label>
+        <input type="number" id="guests" name="guests" min="1" required>
+      </fieldset>
+
+    <!-- Reservation Details -->
+      <fieldset>
+        <legend>Reservation Details</legend>
+        <label for="checkin">Check-In *</label>
+        <input type="date" id="checkin" name="checkin" required>
+
+        <label for="checkout">Check-Out *</label>
+        <input type="date" id="checkout" name="checkout" required>
+
+        <label for="room">Select Room *</label>
+        <select id="room" name="room" required>
+          <option value="">-- Choose a Room --</option>
+          <option value="water">Water Room</option>
+          <option value="sand">Sand Room</option>
+        </select>
+
+        <label for="requests">Special Requests</label>
+        <textarea id="requests" name="requests" rows="5" cols="30"></textarea>
+      </fieldset>
+      
+    <!-- Additional Services -->
+      <fieldset>
+        <legend>Additional Services</legend>
+
+        <input type="checkbox" id="breakfast" name="services" value="breakfast">
+        <label for="breakfast">Breakfast - $15 per person</label>
+
+        <input type="checkbox" id="parking" name="services" value="parking">
+        <label for="parking">Parking - $10 per day</label>
+
+        <input type="checkbox" id="spa" name="services" value="spa">
+        <label for="spa">Spa Treatment - $50 per person</label>
+
+        <input type="checkbox" id="roomservice" name="services" value="room service">
+        <label for="roomservice">Room Service - $20 per order</label>
+
+        <input type="checkbox" id="transport" name="services" value="airport transportation">
+        <label for="transport">Airport Transportation - $35 per trip</label>
+
+        <input type="checkbox" id="decoration" name="services" value="romantic decoration">
+        <label for="decoration">Romantic Room Decoration - $45 per room</label>
+      </fieldset>
+
+    <!-- Submit Button -->
+      <input type="submit" value="Submit Reservation">
+    </form>
+  </main>
+
+<!-- Footer -->
+  <footer>
+    Copyright &copy; 2026<br>
+    <a href="mailto:rdfereirabravo@amarillocollege.com">Rodolfo Fereira</a>
+  </footer>
+
+</div>
+</body>
+</html>
