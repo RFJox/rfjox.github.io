@@ -441,3 +441,17 @@ footer {
               font-size: 12px;
        }
 }
+
+#countdown {
+       background-color: #4069a7;
+       color: white;
+       text-align: center;
+       padding: 5px;
+       margin: 10px auto;
+       max-width: 600px;
+       border-radius: 65px;
+}
+
+#timer {
+       font-size: 20px;
+}
