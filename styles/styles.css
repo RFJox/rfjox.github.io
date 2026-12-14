@@ -60,7 +60,7 @@ body {
 
 
 
-/*Welcome Logo - The one in home page*/
+/*Welcome Logo - The one in home and contact page*/
 .welcome-logo {
        max-width: 100%;
        height: auto;
@@ -454,4 +454,14 @@ footer {
 
 #timer {
        font-size: 20px;
+}
+
+
+/*Little Map Design*/
+#map {
+       width: 100%;
+       max-width: 800px;
+       height: 400px;
+       border: 2px solid #555;
+       margin: 20px auto;
 }
